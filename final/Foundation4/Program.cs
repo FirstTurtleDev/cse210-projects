@@ -9,10 +9,19 @@ class Program
             new Swimming(new DateTime(2026, 12, 9), 40, 32)
         };
 
+        // Extra feature: total the distance and exercise time for all workouts.
+        double totalDistance = 0;
+        int totalMinutes = 0;
+
         foreach (Activity activity in activities)
         {
             Console.WriteLine(activity.GetSummary());
+            totalDistance += activity.GetDistance();
+            totalMinutes += activity.DurationMinutes;
         }
+
+        Console.WriteLine();
+        Console.WriteLine($"Workout totals: {activities.Count} workouts, {totalDistance:F2} km, {totalMinutes} min");
     }
 }
 

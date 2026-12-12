@@ -9,7 +9,7 @@ abstract class Activity
         _durationMinutes = durationMinutes;
     }
 
-    protected int DurationMinutes => _durationMinutes;
+    public int DurationMinutes => _durationMinutes;
 
     public abstract double GetDistance();
     public abstract double GetSpeed();
